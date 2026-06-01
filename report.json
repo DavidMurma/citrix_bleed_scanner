@@ -1,0 +1,11 @@
+{
+    "timestamp": "2026-06-01T11:38:40.706960",
+    "target": "https://example.com",
+    "reachable": true,
+    "status_code": 200,
+    "final_url": "https://example.com/",
+    "netscaler_detected": false,
+    "version_found": false,
+    "vulnerable": false,
+    "confidence": "LOW"
+}
